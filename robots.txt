@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grupoindustrialjung.github.io/metalurgicajung/sitemap.xml

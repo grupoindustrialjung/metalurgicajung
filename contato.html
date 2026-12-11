@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato e Orçamento | Jung Metalúrgica</title>
+<meta name="description" content="Fale com a Jung Metalúrgica: WhatsApp (49) 99907-4792, telefone (49) 3565-4343, vendas02@metalurgicajung.com.br. Fraiburgo/SC, atendimento em todo o Brasil.">
+<link rel="icon" href="assets/img/logo-jung.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><img src="assets/img/logo-jung.png" alt="Jung Metalúrgica"><span>JUNG<small>Metalúrgica</small></span></a>
+    <button class="hamb" onclick="document.getElementById('menu').classList.toggle('aberto')" aria-label="Menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Início</a>
+      <a href="cavaletes.html">Cavaletes</a>
+      <a href="biomassa.html">Biomassa</a>
+      <a href="roscas.html">Roscas</a>
+      <a href="estruturas.html">Estruturas</a>
+      
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html" class="ativo">Contato</a>
+    </nav>
+    <a class="btn whats" href="https://wa.me/5549999074792?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Jung." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="crumb">Fale conosco</p>
+    <h1>Solicite seu orçamento</h1>
+    <p class="lead">Envie as medidas, o desenho ou a foto do que você precisa. Retornamos com preço e prazo de fabricação.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Canais diretos</p>
+      <h2>Como falar com a Jung</h2>
+      <div class="spec" style="grid-template-columns:1fr">
+        <div><b>WhatsApp comercial</b><span><a href="https://wa.me/5549999074792" target="_blank" rel="noopener">(49) 99907-4792</a> — orçamentos e dúvidas técnicas</span></div>
+        <div><b>Telefone</b><span><a href="tel:+554935654343">(49) 3565-4343</a></span></div>
+        <div><b>E-mail</b><span><a href="mailto:vendas02@metalurgicajung.com.br">vendas02@metalurgicajung.com.br</a></span></div>
+        <div><b>Endereço</b><span>SC-452, 663 – Liberata, Fraiburgo/SC</span></div>
+        <div><b>Horário</b><span>Segunda a sexta, horário comercial</span></div>
+      </div>
+      <p class="lead">Atendemos indústrias em todo o Brasil, com entrega programada conforme o projeto.</p>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem">
+        <a class="btn whats" href="https://wa.me/5549999074792?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        
+      </div>
+    </div>
+    <form class="orc" id="orcForm" data-linha="Contato pelo site">
+      <div class="linha">
+        <div><label>Seu nome</label><input name="nome" required placeholder="Nome"></div>
+        <div><label>Empresa</label><input name="empresa" placeholder="Empresa"></div>
+      </div>
+      <div class="linha">
+        <div><label>Cidade/UF</label><input name="cidade" placeholder="Cidade/UF"></div>
+        <div><label>Assunto</label>
+          <select onchange="document.getElementById('det').value='Assunto: '+this.value">
+            <option value="">Selecione</option><option>Cavaletes e transportadores</option><option>Alimentação de biomassa</option><option>Roscas transportadoras</option><option>Estruturas metálicas</option><option>Outro</option>
+          </select></div>
+      </div>
+      <div><label>Mensagem</label><textarea id="det" name="detalhe" rows="4" placeholder="Descreva o que você precisa: medidas, quantidade, prazo desejado"></textarea></div>
+      <button class="btn whats" type="submit">Enviar pelo WhatsApp</button>
+      <p class="nota">Ao enviar, abrimos o WhatsApp com a mensagem pronta. É só confirmar o envio. Se preferir, escreva para vendas02@metalurgicajung.com.br.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div><h4>Jung Metalúrgica</h4><p>Equipamentos industriais sob medida em aço carbono e inox, com engenharia própria em Fraiburgo/SC.</p><p style="margin-top:.6rem">SC-452, 663 – Liberata<br>Fraiburgo/SC · Brasil</p></div>
+      <div><h4>Linhas</h4><a href="cavaletes.html">Cavaletes e Transportadores</a><a href="biomassa.html">Alimentação de Biomassa</a><a href="roscas.html">Roscas Transportadoras</a><a href="estruturas.html">Moegas, Tanques e Estruturas</a></div>
+      <div><h4>Catálogos</h4><a href="assets/catalogos/catalogo-cavaletes.pdf" target="_blank" rel="noopener">Catálogo de Cavaletes</a><a href="assets/catalogos/catalogo-maquinas.pdf" target="_blank" rel="noopener">Catálogo de Máquinas</a><a href="assets/catalogos/portfolio-estruturas.pdf" target="_blank" rel="noopener">Portfólio de Estruturas</a><a href="assets/catalogos/apresentacao-thermofeed.pdf" target="_blank" rel="noopener">Apresentação ThermoFeed</a></div>
+      <div><h4>Contato</h4><a href="https://wa.me/5549999074792" target="_blank" rel="noopener">WhatsApp: (49) 99907-4792</a><a href="tel:+554935654343">Telefone: (49) 3565-4343</a><a href="mailto:vendas02@metalurgicajung.com.br">vendas02@metalurgicajung.com.br</a><a href="https://www.instagram.com/jungmetalurgica" target="_blank" rel="noopener">Instagram: @jungmetalurgica</a></div>
+    </div>
+    <div class="base"><span>© <span class="ano"></span> Metalúrgica Jung · Todos os direitos reservados</span><span>Fraiburgo/SC · Atendimento em todo o Brasil</span></div>
+  </div>
+</footer>
+<a class="whats-float" href="https://wa.me/5549999074792?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Jung." target="_blank" rel="noopener">WhatsApp</a>
+<script src="assets/js/orcamento.js"></script>
+<script>document.querySelectorAll('.ano').forEach(e=>e.textContent=new Date().getFullYear());</script>
+</body>
+</html>
